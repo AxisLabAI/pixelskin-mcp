@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pixelskin": {
+      "type": "http",
+      "url": "https://pixelskin.app/mcp"
+    }
+  }
+}
