@@ -2,7 +2,7 @@
 
 [![PixelSkin MCP — Minecraft skins made in chat. Iron Man rendered from the included skin.](assets/banner.png)](https://pixelskin.app/mcp)
 
-[Quick start](#connect-claude-chatgpt-cursor-or-codex) · [Skin gallery](#example-skins) · [Agent skill](skills/pixelskin/SKILL.md) · [MCP documentation](https://pixelskin.app/mcp) · [Web editor](https://pixelskin.app/editor)
+[Quick start](#connect-claude-chatgpt-cursor-or-codex) · [Skin gallery](#example-skins) · [Install the painting skill](#install-the-painting-skill) · [MCP documentation](https://pixelskin.app/mcp) · [Web editor](https://pixelskin.app/editor)
 
 Describe a Minecraft character in your AI chat. PixelSkin paints it on a 64×64 canvas, saves each revision, and lets you open the same skin in the [3D editor](https://pixelskin.app/editor) to finish it by hand.
 
@@ -34,9 +34,17 @@ If your assistant asks you to add the server yourself, use the configuration for
 
 Once connected, try **“Make an Iron Man Minecraft skin.”** Your assistant can start a Classic or Slim skin, paint it, inspect a revision, and open the result in the web editor. Clients that support MCP Apps can also display an interactive canvas.
 
-## Give your agent the painting skill
+## Install the painting skill
 
-The [PixelSkin skill](skills/pixelskin/SKILL.md) explains how to paint individual faces, mirror limbs and check a revision. In a Claude Code project, copy the `skills/pixelskin` directory into `.claude/skills/`, then invoke `/pixelskin` with a character description. In other clients, give the assistant the skill file as context alongside your prompt. The skill uses the same MCP connection configured above.
+The [painting skill](skills/pixelskin/SKILL.md) teaches your agent how to shade a Minecraft skin, mirror details across limbs, and check the result from four angles. [Connect the PixelSkin MCP server](#connect-claude-chatgpt-cursor-or-codex), then run this command in your project and choose your agent:
+
+```sh
+npx skills add AxisLabAI/pixelskin-mcp --skill pixelskin
+```
+
+Try it: **“Make an Iron Man Minecraft skin.”**
+
+For a manual Claude Code install, copy `skills/pixelskin` into `.claude/skills/` and invoke `/pixelskin` with your character description. In a client without skill installation, share the skill file as context.
 
 ## Preview and export
 

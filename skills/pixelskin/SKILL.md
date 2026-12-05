@@ -1,6 +1,14 @@
 ---
 name: pixelskin
 description: Paint Minecraft skins with the PixelSkin MCP server (https://pixelskin.app/mcp). Use when the user wants to create, edit, review, or export a Minecraft Java/Bedrock skin, or turn a character description or reference image into a 64x64 skin.
+license: MIT
+metadata:
+  author: AxisLabAI
+  runtime: [claude-code, codex, cursor]
+permissions:
+  filesystem: none
+  network: https://pixelskin.app/mcp
+  shell_exec: false
 ---
 
 # PixelSkin skin painting
@@ -29,6 +37,12 @@ Every write (`create_skin`, `apply_skin_ops`, `switch_skin_model`) needs a new U
 5. **Inspect** the returned image. Its four views, left to right, are the front, the character's right side, the back, and the character's left side. Check the colors, the face, the left/right placement, and that the front and back line up at the side seams.
 6. **Refine** for 1 or 2 rounds, fixing only clear problems. Pass `parentRevisionId` if the user may also be editing in the canvas.
 7. **Finish** by giving the user one markdown link, `[Edit in PixelSkin](<editorUrl>)`, from the latest result. The editor opens the skin in 3D for hand edits and downloads the PNG. Do not add separate download links. The link lasts 7 days. Call `export_skin` with `includeBase64: true` only when the user asks for the file in chat.
+
+## Verification Checklist
+
+- [ ] Before painting, confirm that the client lists `create_skin` and `apply_skin_ops` from PixelSkin.
+- [ ] Inspect the latest four-view preview for unpainted faces and gaps where the front and back meet. Correct any gaps and inspect the new revision.
+- [ ] Share the editor link from the revision you inspected.
 
 ## Coordinates
 
