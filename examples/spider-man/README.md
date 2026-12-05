@@ -17,4 +17,4 @@ Ask your connected assistant to make the skin with the prompt above for its own 
 
 For a second revision, try: **“Make the blue sections of the suit navy.”**
 
-[Browse all skins](../../README.md#example-skins) · [Connect your assistant](../../README.md#connect-your-assistant) · [MCP documentation](https://pixelskin.app/mcp)
+[Browse all skins](../../README.md#example-skins) · [Connect your assistant](../../README.md#connect-claude-chatgpt-cursor-or-codex) · [MCP documentation](https://pixelskin.app/mcp)

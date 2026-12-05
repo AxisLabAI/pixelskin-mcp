@@ -1,8 +1,8 @@
-# PixelSkin MCP
+# PixelSkin MCP — Minecraft Skin MCP Server
 
 [![PixelSkin MCP — Minecraft skins made in chat. Iron Man rendered from the included skin.](assets/banner.png)](https://pixelskin.app/mcp)
 
-[Quick start](#connect-your-assistant) · [Skin gallery](#example-skins) · [Agent skill](skills/pixelskin/SKILL.md) · [MCP documentation](https://pixelskin.app/mcp) · [Web editor](https://pixelskin.app/editor)
+[Quick start](#connect-claude-chatgpt-cursor-or-codex) · [Skin gallery](#example-skins) · [Agent skill](skills/pixelskin/SKILL.md) · [MCP documentation](https://pixelskin.app/mcp) · [Web editor](https://pixelskin.app/editor)
 
 Describe a Minecraft character in your AI chat. PixelSkin paints it on a 64×64 canvas, saves each revision, and lets you open the same skin in the [3D editor](https://pixelskin.app/editor) to finish it by hand.
 
@@ -15,7 +15,7 @@ Describe a Minecraft character in your AI chat. PixelSkin paints it on a 64×64 
 
 Select a character to see its prompt, four-view preview and exact paint operations. Each download is a playable Classic skin. [How to use a skin in Minecraft](https://pixelskin.app/blog/how-to-change-minecraft-skin)
 
-## Connect your assistant
+## Connect Claude, ChatGPT, Cursor, or Codex
 
 **Server URL:** `https://pixelskin.app/mcp` (Streamable HTTP)
 
