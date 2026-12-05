@@ -6,7 +6,7 @@
 
 Ask your connected assistant to make the skin with the prompt above for its own interpretation. To reproduce the pictured character, use the saved paint operations below. The preview and the playable texture were generated from that exact batch in a local PixelSkin MCP session.
 
-**[Download the finished 64×64 skin](skin.png)** and choose **Classic** arms when importing it into Minecraft. The wide image above is the inspection preview; the square PNG is the file to import.
+**[Download the finished 64×64 skin](https://raw.githubusercontent.com/AxisLabAI/pixelskin-mcp/main/examples/iron-man/skin.png)** and choose **Classic** arms when importing it into Minecraft. The wide image above is the inspection preview; the square PNG is the file to import.
 
 ## Reproduce the example
 
@@ -16,3 +16,5 @@ Ask your connected assistant to make the skin with the prompt above for its own 
 4. To export your own copy from the hosted service, request `export_skin` with the same session ID and `includeBase64: true`. Follow the sign-in or unlock prompt if one appears. After a successful export, decode `structuredContent.pngBase64` as a PNG.
 
 For a second revision, try: **“Give the armor silver panels in place of gold.”**
+
+[Browse all skins](../../README.md#example-skins) · [Connect your assistant](../../README.md#connect-your-assistant) · [MCP documentation](https://pixelskin.app/mcp)

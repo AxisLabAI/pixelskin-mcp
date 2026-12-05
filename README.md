@@ -1,17 +1,19 @@
 # PixelSkin MCP
 
-Make and edit Minecraft skins in your AI chat. Connect your assistant to PixelSkin, describe a character, then ask for changes while looking at the same skin. This repository contains the official client configurations, painting skill, and three worked examples for the hosted PixelSkin MCP server.
+[![PixelSkin MCP — Minecraft skins made in chat. Iron Man rendered from the included skin.](assets/banner.png)](https://pixelskin.app/mcp)
 
-![Iron Man Minecraft skin with red and gold armor and a cyan arc reactor](examples/iron-man/preview.png)
+[Quick start](#connect-your-assistant) · [Skin gallery](#example-skins) · [Agent skill](skills/pixelskin/SKILL.md) · [MCP documentation](https://pixelskin.app/mcp) · [Web editor](https://pixelskin.app/editor)
+
+Describe a Minecraft character in your AI chat. PixelSkin paints it on a 64×64 canvas, saves each revision, and lets you open the same skin in the [3D editor](https://pixelskin.app/editor) to finish it by hand.
 
 ## Example skins
 
-| Iron Man | Venom | Spider-Man |
-| --- | --- | --- |
-| [Reproduce the armor](examples/iron-man/README.md) | [Reproduce the symbiote](examples/venom/README.md) | [Reproduce the webbed suit](examples/spider-man/README.md) |
-| [Download skin](examples/iron-man/skin.png) | [Download skin](examples/venom/skin.png) | [Download skin](examples/spider-man/skin.png) |
+| [Iron Man](examples/iron-man/README.md) | [Venom](examples/venom/README.md) | [Spider-Man](examples/spider-man/README.md) |
+| :---: | :---: | :---: |
+| [![Iron Man with a gold faceplate and cyan chest reactor](assets/iron-man.png)](examples/iron-man/README.md) | [![Venom with a white spider emblem and pink tongue](assets/venom.png)](examples/venom/README.md) | [![Spider-Man with white eye lenses and a red and blue webbed suit](assets/spider-man.png)](examples/spider-man/README.md) |
+| [Download PNG](https://raw.githubusercontent.com/AxisLabAI/pixelskin-mcp/main/examples/iron-man/skin.png) | [Download PNG](https://raw.githubusercontent.com/AxisLabAI/pixelskin-mcp/main/examples/venom/skin.png) | [Download PNG](https://raw.githubusercontent.com/AxisLabAI/pixelskin-mcp/main/examples/spider-man/skin.png) |
 
-Each example includes a prompt, the exact paint operations, a four-view preview, and a Classic 64×64 skin.
+Select a character to see its prompt, four-view preview and exact paint operations. Each download is a playable Classic skin. [How to use a skin in Minecraft](https://pixelskin.app/blog/how-to-change-minecraft-skin)
 
 ## Connect your assistant
 
@@ -39,6 +41,14 @@ The [PixelSkin skill](skills/pixelskin/SKILL.md) explains how to paint individua
 ## Preview and export
 
 Painting and previewing through MCP use your assistant's model. Your AI client's usage limits may apply. Sign in to PixelSkin to export your own finished skin. Your first three skin unlocks are free. Each additional skin costs five PixelSkin credits to unlock, with your confirmation. You can export an unlocked skin again for free.
+
+## More from PixelSkin
+
+<a href="https://pixelskin.app/"><img src="assets/pixelskin-icon.png" width="48" height="48" alt="PixelSkin home"></a>
+
+- [Generate skins from code](https://pixelskin.app/api-docs) with the PixelSkin API.
+- [Read the changelog](https://pixelskin.app/changelog) for new tools and editor features.
+- [Report a setup issue](https://github.com/AxisLabAI/pixelskin-mcp/issues) with the name of your client and the step where you got stuck.
 
 ## License
 
